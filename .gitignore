@@ -1,6 +1,7 @@
 # Package manager builds
 elpaca/builds/
 elpaca/sources/
+elpaca/cache/
 elpa/
 eln-cache/
 
