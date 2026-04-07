@@ -1,0 +1,20 @@
+# Package manager builds
+elpaca/builds/
+elpaca/sources/
+elpa/
+eln-cache/
+
+# Auto-save and session data
+auto-save-list/
+.lsp-session-v1
+recentf
+projectile-bookmarks.eld
+tramp
+
+# Backup files
+*~
+\#*\#
+.\#*
+
+# Byte-compiled files
+*.elc
